@@ -23,6 +23,10 @@ From the jobsite to useful AI. I build it into real engineering work.
 
 把分散的招投标公告和政策信号收成可以筛选、可以判断的机会清单。公开体验在个人网站。
 
+### [今日三问](https://github.com/yiming-Falcon/daily-three-questions)
+
+每天早上，AI 根据你前一天自己写下的东西，从三个不同的视角各问你一个问题，推到待办软件里。一份可以直接拿去用的 skill，带 19 个提问视角。
+
 ## 别处
 
 - 个人网站：[yimingfalcon.com](https://yimingfalcon.com/)
